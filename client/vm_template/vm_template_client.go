@@ -46,7 +46,9 @@ type ClientService interface {
 }
 
 /*
-CloneVMTemplateFromVM clone Vm template from Vm API
+	CloneVMTemplateFromVM Only supports hyperconverged clusters. For compute-only clusters, use
+
+/clone-content-library-vm-template-from-vm instead.
 */
 func (a *Client) CloneVMTemplateFromVM(params *CloneVMTemplateFromVMParams, opts ...ClientOption) (*CloneVMTemplateFromVMOK, error) {
 	// TODO: Validate the params before sending
@@ -84,7 +86,9 @@ func (a *Client) CloneVMTemplateFromVM(params *CloneVMTemplateFromVMParams, opts
 }
 
 /*
-ConvertVMTemplateFromVM convert Vm template from Vm API
+	ConvertVMTemplateFromVM Only supports hyperconverged clusters. For compute-only clusters, use
+
+/convert-content-library-vm-template-from-vm instead.
 */
 func (a *Client) ConvertVMTemplateFromVM(params *ConvertVMTemplateFromVMParams, opts ...ClientOption) (*ConvertVMTemplateFromVMOK, error) {
 	// TODO: Validate the params before sending

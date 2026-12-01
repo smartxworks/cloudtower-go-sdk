@@ -73,6 +73,9 @@ type VMVolumeSnapshot struct {
 	// Required: true
 	Name *string `json:"name"`
 
+	// path
+	Path *string `json:"path,omitempty"`
+
 	// provision policy
 	ProvisionPolicy *string `json:"provision_policy,omitempty"`
 
@@ -94,6 +97,9 @@ type VMVolumeSnapshot struct {
 
 	// unique size
 	UniqueSize *float64 `json:"unique_size,omitempty"`
+
+	// vcfs snapshot id
+	VcfsSnapshotID *string `json:"vcfs_snapshot_id,omitempty"`
 
 	// vm volume
 	VMVolume *NestedVMVolume `json:"vm_volume,omitempty"`
@@ -141,6 +147,8 @@ type VMVolumeSnapshotMarshalOpts struct {
 
 	Name_Explicit_Null_When_Empty bool
 
+	Path_Explicit_Null_When_Empty bool
+
 	ProvisionPolicy_Explicit_Null_When_Empty bool
 
 	ResidentInCache_Explicit_Null_When_Empty bool
@@ -154,6 +162,8 @@ type VMVolumeSnapshotMarshalOpts struct {
 	Type_Explicit_Null_When_Empty bool
 
 	UniqueSize_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotID_Explicit_Null_When_Empty bool
 
 	VMVolume_Explicit_Null_When_Empty bool
 
@@ -464,6 +474,26 @@ func (m VMVolumeSnapshot) MarshalJSON() ([]byte, error) {
 		first = false
 	}
 
+	// handle nullable field path
+	if m.Path != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path\":")
+		bytes, err := swag.WriteJSON(m.Path)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.Path_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path\":null")
+		first = false
+	}
+
 	// handle nullable field provision_policy
 	if m.ProvisionPolicy != nil {
 		if !first {
@@ -601,6 +631,26 @@ func (m VMVolumeSnapshot) MarshalJSON() ([]byte, error) {
 			b.WriteString(",")
 		}
 		b.WriteString("\"unique_size\":null")
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id
+	if m.VcfsSnapshotID != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotID)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotID_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id\":null")
 		first = false
 	}
 

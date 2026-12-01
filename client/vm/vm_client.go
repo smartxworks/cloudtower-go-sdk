@@ -460,7 +460,9 @@ func (a *Client) CloneVM(params *CloneVMParams, opts ...ClientOption) (*CloneVMO
 }
 
 /*
-ConvertVMTemplateToVM convert Vm template to Vm API
+	ConvertVMTemplateToVM Only supports hyperconverged clusters. For compute-only clusters, use
+
+/create-vm-from-content-library-template with a content library template ID.
 */
 func (a *Client) ConvertVMTemplateToVM(params *ConvertVMTemplateToVMParams, opts ...ClientOption) (*ConvertVMTemplateToVMOK, error) {
 	// TODO: Validate the params before sending
@@ -612,7 +614,9 @@ func (a *Client) CreateVMFromContentLibraryTemplateBatch(params *CreateVMFromCon
 }
 
 /*
-CreateVMFromTemplate create Vm from template API
+	CreateVMFromTemplate Only supports hyperconverged clusters. For compute-only clusters, use
+
+/create-vm-from-content-library-template with a content library template ID.
 */
 func (a *Client) CreateVMFromTemplate(params *CreateVMFromTemplateParams, opts ...ClientOption) (*CreateVMFromTemplateOK, error) {
 	// TODO: Validate the params before sending

@@ -43,6 +43,8 @@ import (
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/content_library_image"
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/content_library_vm_template"
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/datacenter"
+	"github.com/smartxworks/cloudtower-go-sdk/v2/client/datastore"
+	"github.com/smartxworks/cloudtower-go-sdk/v2/client/datastore_mount"
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/deploy"
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/discovered_host"
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/disk"
@@ -102,6 +104,7 @@ import (
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/snapshot_plan_task"
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/snmp_transport"
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/snmp_trap_receiver"
+	"github.com/smartxworks/cloudtower-go-sdk/v2/client/storage_cluster_config"
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/svt_image"
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/sync_replication_plan"
 	"github.com/smartxworks/cloudtower-go-sdk/v2/client/system_audit_log"
@@ -234,6 +237,8 @@ func New(transport runtime.ClientTransport, formats strfmt.Registry) *Cloudtower
 	cli.ContentLibraryImage = content_library_image.New(transport, formats)
 	cli.ContentLibraryVMTemplate = content_library_vm_template.New(transport, formats)
 	cli.Datacenter = datacenter.New(transport, formats)
+	cli.Datastore = datastore.New(transport, formats)
+	cli.DatastoreMount = datastore_mount.New(transport, formats)
 	cli.Deploy = deploy.New(transport, formats)
 	cli.DiscoveredHost = discovered_host.New(transport, formats)
 	cli.Disk = disk.New(transport, formats)
@@ -293,6 +298,7 @@ func New(transport runtime.ClientTransport, formats strfmt.Registry) *Cloudtower
 	cli.SnapshotPlanTask = snapshot_plan_task.New(transport, formats)
 	cli.SnmpTransport = snmp_transport.New(transport, formats)
 	cli.SnmpTrapReceiver = snmp_trap_receiver.New(transport, formats)
+	cli.StorageClusterConfig = storage_cluster_config.New(transport, formats)
 	cli.SvtImage = svt_image.New(transport, formats)
 	cli.SyncReplicationPlan = sync_replication_plan.New(transport, formats)
 	cli.SystemAuditLog = system_audit_log.New(transport, formats)
@@ -450,6 +456,10 @@ type Cloudtower struct {
 
 	Datacenter datacenter.ClientService
 
+	Datastore datastore.ClientService
+
+	DatastoreMount datastore_mount.ClientService
+
 	Deploy deploy.ClientService
 
 	DiscoveredHost discovered_host.ClientService
@@ -567,6 +577,8 @@ type Cloudtower struct {
 	SnmpTransport snmp_transport.ClientService
 
 	SnmpTrapReceiver snmp_trap_receiver.ClientService
+
+	StorageClusterConfig storage_cluster_config.ClientService
 
 	SvtImage svt_image.ClientService
 
@@ -691,6 +703,8 @@ func (c *Cloudtower) SetTransport(transport runtime.ClientTransport) {
 	c.ContentLibraryImage.SetTransport(transport)
 	c.ContentLibraryVMTemplate.SetTransport(transport)
 	c.Datacenter.SetTransport(transport)
+	c.Datastore.SetTransport(transport)
+	c.DatastoreMount.SetTransport(transport)
 	c.Deploy.SetTransport(transport)
 	c.DiscoveredHost.SetTransport(transport)
 	c.Disk.SetTransport(transport)
@@ -750,6 +764,7 @@ func (c *Cloudtower) SetTransport(transport runtime.ClientTransport) {
 	c.SnapshotPlanTask.SetTransport(transport)
 	c.SnmpTransport.SetTransport(transport)
 	c.SnmpTrapReceiver.SetTransport(transport)
+	c.StorageClusterConfig.SetTransport(transport)
 	c.SvtImage.SetTransport(transport)
 	c.SyncReplicationPlan.SetTransport(transport)
 	c.SystemAuditLog.SetTransport(transport)

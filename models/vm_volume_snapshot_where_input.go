@@ -383,6 +383,48 @@ type VMVolumeSnapshotWhereInput struct {
 	// name starts with
 	NameStartsWith *string `json:"name_starts_with,omitempty"`
 
+	// path
+	Path *string `json:"path,omitempty"`
+
+	// path contains
+	PathContains *string `json:"path_contains,omitempty"`
+
+	// path ends with
+	PathEndsWith *string `json:"path_ends_with,omitempty"`
+
+	// path gt
+	PathGt *string `json:"path_gt,omitempty"`
+
+	// path gte
+	PathGte *string `json:"path_gte,omitempty"`
+
+	// path in
+	PathIn []string `json:"path_in,omitempty"`
+
+	// path lt
+	PathLt *string `json:"path_lt,omitempty"`
+
+	// path lte
+	PathLte *string `json:"path_lte,omitempty"`
+
+	// path not
+	PathNot *string `json:"path_not,omitempty"`
+
+	// path not contains
+	PathNotContains *string `json:"path_not_contains,omitempty"`
+
+	// path not ends with
+	PathNotEndsWith *string `json:"path_not_ends_with,omitempty"`
+
+	// path not in
+	PathNotIn []string `json:"path_not_in,omitempty"`
+
+	// path not starts with
+	PathNotStartsWith *string `json:"path_not_starts_with,omitempty"`
+
+	// path starts with
+	PathStartsWith *string `json:"path_starts_with,omitempty"`
+
 	// provision policy
 	ProvisionPolicy *string `json:"provision_policy,omitempty"`
 
@@ -517,6 +559,48 @@ type VMVolumeSnapshotWhereInput struct {
 
 	// unique size not in
 	UniqueSizeNotIn []float64 `json:"unique_size_not_in,omitempty"`
+
+	// vcfs snapshot id
+	VcfsSnapshotID *string `json:"vcfs_snapshot_id,omitempty"`
+
+	// vcfs snapshot id contains
+	VcfsSnapshotIDContains *string `json:"vcfs_snapshot_id_contains,omitempty"`
+
+	// vcfs snapshot id ends with
+	VcfsSnapshotIDEndsWith *string `json:"vcfs_snapshot_id_ends_with,omitempty"`
+
+	// vcfs snapshot id gt
+	VcfsSnapshotIDGt *string `json:"vcfs_snapshot_id_gt,omitempty"`
+
+	// vcfs snapshot id gte
+	VcfsSnapshotIDGte *string `json:"vcfs_snapshot_id_gte,omitempty"`
+
+	// vcfs snapshot id in
+	VcfsSnapshotIDIn []string `json:"vcfs_snapshot_id_in,omitempty"`
+
+	// vcfs snapshot id lt
+	VcfsSnapshotIDLt *string `json:"vcfs_snapshot_id_lt,omitempty"`
+
+	// vcfs snapshot id lte
+	VcfsSnapshotIDLte *string `json:"vcfs_snapshot_id_lte,omitempty"`
+
+	// vcfs snapshot id not
+	VcfsSnapshotIDNot *string `json:"vcfs_snapshot_id_not,omitempty"`
+
+	// vcfs snapshot id not contains
+	VcfsSnapshotIDNotContains *string `json:"vcfs_snapshot_id_not_contains,omitempty"`
+
+	// vcfs snapshot id not ends with
+	VcfsSnapshotIDNotEndsWith *string `json:"vcfs_snapshot_id_not_ends_with,omitempty"`
+
+	// vcfs snapshot id not in
+	VcfsSnapshotIDNotIn []string `json:"vcfs_snapshot_id_not_in,omitempty"`
+
+	// vcfs snapshot id not starts with
+	VcfsSnapshotIDNotStartsWith *string `json:"vcfs_snapshot_id_not_starts_with,omitempty"`
+
+	// vcfs snapshot id starts with
+	VcfsSnapshotIDStartsWith *string `json:"vcfs_snapshot_id_starts_with,omitempty"`
 
 	// vm volume
 	VMVolume *VMVolumeWhereInput `json:"vm_volume,omitempty"`
@@ -839,6 +923,34 @@ type VMVolumeSnapshotWhereInputMarshalOpts struct {
 
 	NameStartsWith_Explicit_Null_When_Empty bool
 
+	Path_Explicit_Null_When_Empty bool
+
+	PathContains_Explicit_Null_When_Empty bool
+
+	PathEndsWith_Explicit_Null_When_Empty bool
+
+	PathGt_Explicit_Null_When_Empty bool
+
+	PathGte_Explicit_Null_When_Empty bool
+
+	PathIn_Explicit_Null_When_Empty bool
+
+	PathLt_Explicit_Null_When_Empty bool
+
+	PathLte_Explicit_Null_When_Empty bool
+
+	PathNot_Explicit_Null_When_Empty bool
+
+	PathNotContains_Explicit_Null_When_Empty bool
+
+	PathNotEndsWith_Explicit_Null_When_Empty bool
+
+	PathNotIn_Explicit_Null_When_Empty bool
+
+	PathNotStartsWith_Explicit_Null_When_Empty bool
+
+	PathStartsWith_Explicit_Null_When_Empty bool
+
 	ProvisionPolicy_Explicit_Null_When_Empty bool
 
 	ProvisionPolicyContains_Explicit_Null_When_Empty bool
@@ -928,6 +1040,34 @@ type VMVolumeSnapshotWhereInputMarshalOpts struct {
 	UniqueSizeNot_Explicit_Null_When_Empty bool
 
 	UniqueSizeNotIn_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotID_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDContains_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDEndsWith_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDGt_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDGte_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDIn_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDLt_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDLte_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDNot_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDNotContains_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDNotEndsWith_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDNotIn_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDNotStartsWith_Explicit_Null_When_Empty bool
+
+	VcfsSnapshotIDStartsWith_Explicit_Null_When_Empty bool
 
 	VMVolume_Explicit_Null_When_Empty bool
 
@@ -3244,6 +3384,274 @@ func (m VMVolumeSnapshotWhereInput) MarshalJSON() ([]byte, error) {
 		first = false
 	}
 
+	// handle nullable field path
+	if m.Path != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path\":")
+		bytes, err := swag.WriteJSON(m.Path)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.Path_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path\":null")
+		first = false
+	}
+
+	// handle nullable field path_contains
+	if m.PathContains != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_contains\":")
+		bytes, err := swag.WriteJSON(m.PathContains)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathContains_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_contains\":null")
+		first = false
+	}
+
+	// handle nullable field path_ends_with
+	if m.PathEndsWith != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_ends_with\":")
+		bytes, err := swag.WriteJSON(m.PathEndsWith)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathEndsWith_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_ends_with\":null")
+		first = false
+	}
+
+	// handle nullable field path_gt
+	if m.PathGt != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_gt\":")
+		bytes, err := swag.WriteJSON(m.PathGt)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathGt_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_gt\":null")
+		first = false
+	}
+
+	// handle nullable field path_gte
+	if m.PathGte != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_gte\":")
+		bytes, err := swag.WriteJSON(m.PathGte)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathGte_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_gte\":null")
+		first = false
+	}
+
+	// handle non nullable field path_in with omitempty
+	if !swag.IsZero(m.PathIn) {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_in\":")
+		bytes, err := swag.WriteJSON(m.PathIn)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	}
+
+	// handle nullable field path_lt
+	if m.PathLt != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_lt\":")
+		bytes, err := swag.WriteJSON(m.PathLt)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathLt_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_lt\":null")
+		first = false
+	}
+
+	// handle nullable field path_lte
+	if m.PathLte != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_lte\":")
+		bytes, err := swag.WriteJSON(m.PathLte)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathLte_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_lte\":null")
+		first = false
+	}
+
+	// handle nullable field path_not
+	if m.PathNot != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_not\":")
+		bytes, err := swag.WriteJSON(m.PathNot)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathNot_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_not\":null")
+		first = false
+	}
+
+	// handle nullable field path_not_contains
+	if m.PathNotContains != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_not_contains\":")
+		bytes, err := swag.WriteJSON(m.PathNotContains)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathNotContains_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_not_contains\":null")
+		first = false
+	}
+
+	// handle nullable field path_not_ends_with
+	if m.PathNotEndsWith != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_not_ends_with\":")
+		bytes, err := swag.WriteJSON(m.PathNotEndsWith)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathNotEndsWith_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_not_ends_with\":null")
+		first = false
+	}
+
+	// handle non nullable field path_not_in with omitempty
+	if !swag.IsZero(m.PathNotIn) {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_not_in\":")
+		bytes, err := swag.WriteJSON(m.PathNotIn)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	}
+
+	// handle nullable field path_not_starts_with
+	if m.PathNotStartsWith != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_not_starts_with\":")
+		bytes, err := swag.WriteJSON(m.PathNotStartsWith)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathNotStartsWith_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_not_starts_with\":null")
+		first = false
+	}
+
+	// handle nullable field path_starts_with
+	if m.PathStartsWith != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_starts_with\":")
+		bytes, err := swag.WriteJSON(m.PathStartsWith)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.PathStartsWith_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"path_starts_with\":null")
+		first = false
+	}
+
 	// handle nullable field provision_policy
 	if m.ProvisionPolicy != nil {
 		if !first {
@@ -4081,6 +4489,274 @@ func (m VMVolumeSnapshotWhereInput) MarshalJSON() ([]byte, error) {
 			return nil, err
 		}
 		b.Write(bytes)
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id
+	if m.VcfsSnapshotID != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotID)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotID_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id\":null")
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_contains
+	if m.VcfsSnapshotIDContains != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_contains\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDContains)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDContains_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_contains\":null")
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_ends_with
+	if m.VcfsSnapshotIDEndsWith != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_ends_with\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDEndsWith)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDEndsWith_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_ends_with\":null")
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_gt
+	if m.VcfsSnapshotIDGt != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_gt\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDGt)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDGt_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_gt\":null")
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_gte
+	if m.VcfsSnapshotIDGte != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_gte\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDGte)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDGte_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_gte\":null")
+		first = false
+	}
+
+	// handle non nullable field vcfs_snapshot_id_in with omitempty
+	if !swag.IsZero(m.VcfsSnapshotIDIn) {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_in\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDIn)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_lt
+	if m.VcfsSnapshotIDLt != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_lt\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDLt)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDLt_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_lt\":null")
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_lte
+	if m.VcfsSnapshotIDLte != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_lte\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDLte)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDLte_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_lte\":null")
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_not
+	if m.VcfsSnapshotIDNot != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_not\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDNot)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDNot_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_not\":null")
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_not_contains
+	if m.VcfsSnapshotIDNotContains != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_not_contains\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDNotContains)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDNotContains_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_not_contains\":null")
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_not_ends_with
+	if m.VcfsSnapshotIDNotEndsWith != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_not_ends_with\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDNotEndsWith)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDNotEndsWith_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_not_ends_with\":null")
+		first = false
+	}
+
+	// handle non nullable field vcfs_snapshot_id_not_in with omitempty
+	if !swag.IsZero(m.VcfsSnapshotIDNotIn) {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_not_in\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDNotIn)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_not_starts_with
+	if m.VcfsSnapshotIDNotStartsWith != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_not_starts_with\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDNotStartsWith)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDNotStartsWith_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_not_starts_with\":null")
+		first = false
+	}
+
+	// handle nullable field vcfs_snapshot_id_starts_with
+	if m.VcfsSnapshotIDStartsWith != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_starts_with\":")
+		bytes, err := swag.WriteJSON(m.VcfsSnapshotIDStartsWith)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.VcfsSnapshotIDStartsWith_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"vcfs_snapshot_id_starts_with\":null")
 		first = false
 	}
 

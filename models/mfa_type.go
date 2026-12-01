@@ -41,6 +41,9 @@ const (
 
 	// MfaTypeTotpRecoveryCode captures enum value "TotpRecoveryCode"
 	MfaTypeTotpRecoveryCode MfaType = "TotpRecoveryCode"
+
+	// MfaTypeWebhook captures enum value "Webhook"
+	MfaTypeWebhook MfaType = "Webhook"
 )
 
 // for schema
@@ -48,7 +51,7 @@ var mfaTypeEnum []interface{}
 
 func init() {
 	var res []MfaType
-	if err := json.Unmarshal([]byte(`["Mail","Sms","Totp","TotpRecoveryCode"]`), &res); err != nil {
+	if err := json.Unmarshal([]byte(`["Mail","Sms","Totp","TotpRecoveryCode","Webhook"]`), &res); err != nil {
 		panic(err)
 	}
 	for _, v := range res {

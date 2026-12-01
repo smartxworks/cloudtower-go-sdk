@@ -416,6 +416,30 @@ type ReplicationRestorePointWhereInput struct {
 	// type not in
 	TypeNotIn []BackupRestorePointType `json:"type_not_in,omitempty"`
 
+	// valid size of backup object
+	ValidSizeOfBackupObject *float64 `json:"valid_size_of_backup_object,omitempty"`
+
+	// valid size of backup object gt
+	ValidSizeOfBackupObjectGt *float64 `json:"valid_size_of_backup_object_gt,omitempty"`
+
+	// valid size of backup object gte
+	ValidSizeOfBackupObjectGte *float64 `json:"valid_size_of_backup_object_gte,omitempty"`
+
+	// valid size of backup object in
+	ValidSizeOfBackupObjectIn []float64 `json:"valid_size_of_backup_object_in,omitempty"`
+
+	// valid size of backup object lt
+	ValidSizeOfBackupObjectLt *float64 `json:"valid_size_of_backup_object_lt,omitempty"`
+
+	// valid size of backup object lte
+	ValidSizeOfBackupObjectLte *float64 `json:"valid_size_of_backup_object_lte,omitempty"`
+
+	// valid size of backup object not
+	ValidSizeOfBackupObjectNot *float64 `json:"valid_size_of_backup_object_not,omitempty"`
+
+	// valid size of backup object not in
+	ValidSizeOfBackupObjectNotIn []float64 `json:"valid_size_of_backup_object_not_in,omitempty"`
+
 	// vm
 	VM *VMWhereInput `json:"vm,omitempty"`
 
@@ -770,6 +794,22 @@ type ReplicationRestorePointWhereInputMarshalOpts struct {
 	TypeNot_Explicit_Null_When_Empty bool
 
 	TypeNotIn_Explicit_Null_When_Empty bool
+
+	ValidSizeOfBackupObject_Explicit_Null_When_Empty bool
+
+	ValidSizeOfBackupObjectGt_Explicit_Null_When_Empty bool
+
+	ValidSizeOfBackupObjectGte_Explicit_Null_When_Empty bool
+
+	ValidSizeOfBackupObjectIn_Explicit_Null_When_Empty bool
+
+	ValidSizeOfBackupObjectLt_Explicit_Null_When_Empty bool
+
+	ValidSizeOfBackupObjectLte_Explicit_Null_When_Empty bool
+
+	ValidSizeOfBackupObjectNot_Explicit_Null_When_Empty bool
+
+	ValidSizeOfBackupObjectNotIn_Explicit_Null_When_Empty bool
 
 	VM_Explicit_Null_When_Empty bool
 
@@ -3295,6 +3335,154 @@ func (m ReplicationRestorePointWhereInput) MarshalJSON() ([]byte, error) {
 		}
 		b.WriteString("\"type_not_in\":")
 		bytes, err := swag.WriteJSON(m.TypeNotIn)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	}
+
+	// handle nullable field valid_size_of_backup_object
+	if m.ValidSizeOfBackupObject != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object\":")
+		bytes, err := swag.WriteJSON(m.ValidSizeOfBackupObject)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.ValidSizeOfBackupObject_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object\":null")
+		first = false
+	}
+
+	// handle nullable field valid_size_of_backup_object_gt
+	if m.ValidSizeOfBackupObjectGt != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_gt\":")
+		bytes, err := swag.WriteJSON(m.ValidSizeOfBackupObjectGt)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.ValidSizeOfBackupObjectGt_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_gt\":null")
+		first = false
+	}
+
+	// handle nullable field valid_size_of_backup_object_gte
+	if m.ValidSizeOfBackupObjectGte != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_gte\":")
+		bytes, err := swag.WriteJSON(m.ValidSizeOfBackupObjectGte)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.ValidSizeOfBackupObjectGte_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_gte\":null")
+		first = false
+	}
+
+	// handle non nullable field valid_size_of_backup_object_in with omitempty
+	if !swag.IsZero(m.ValidSizeOfBackupObjectIn) {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_in\":")
+		bytes, err := swag.WriteJSON(m.ValidSizeOfBackupObjectIn)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	}
+
+	// handle nullable field valid_size_of_backup_object_lt
+	if m.ValidSizeOfBackupObjectLt != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_lt\":")
+		bytes, err := swag.WriteJSON(m.ValidSizeOfBackupObjectLt)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.ValidSizeOfBackupObjectLt_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_lt\":null")
+		first = false
+	}
+
+	// handle nullable field valid_size_of_backup_object_lte
+	if m.ValidSizeOfBackupObjectLte != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_lte\":")
+		bytes, err := swag.WriteJSON(m.ValidSizeOfBackupObjectLte)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.ValidSizeOfBackupObjectLte_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_lte\":null")
+		first = false
+	}
+
+	// handle nullable field valid_size_of_backup_object_not
+	if m.ValidSizeOfBackupObjectNot != nil {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_not\":")
+		bytes, err := swag.WriteJSON(m.ValidSizeOfBackupObjectNot)
+		if err != nil {
+			return nil, err
+		}
+		b.Write(bytes)
+		first = false
+	} else if m.MarshalOpts != nil && m.MarshalOpts.ValidSizeOfBackupObjectNot_Explicit_Null_When_Empty {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_not\":null")
+		first = false
+	}
+
+	// handle non nullable field valid_size_of_backup_object_not_in with omitempty
+	if !swag.IsZero(m.ValidSizeOfBackupObjectNotIn) {
+		if !first {
+			b.WriteString(",")
+		}
+		b.WriteString("\"valid_size_of_backup_object_not_in\":")
+		bytes, err := swag.WriteJSON(m.ValidSizeOfBackupObjectNotIn)
 		if err != nil {
 			return nil, err
 		}
